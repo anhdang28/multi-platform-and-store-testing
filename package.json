@@ -1,0 +1,15 @@
+{
+  "name": "multi-platform-and-store-testing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated Cross-Platform & Store Compliance Lab covering Apple App Store, Google Play, Smart TV Focus Graph, and Responsive/Mobile Web quality gates using Node.js built-in standard library (zero external dependencies).",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "verify": "node scripts/validate-repo.mjs",
+    "test:lab": "node --test lab/tests/*.test.mjs",
+    "test": "npm run verify && npm run test:lab"
+  }
+}

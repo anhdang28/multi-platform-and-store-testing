@@ -1,0 +1,38 @@
+{
+  "appName": "MiniShop iOS",
+  "bundleId": "com.minishop.ios.test",
+  "version": "3.4.0-rc1",
+  "privacyManifestPresent": false,
+  "usedRequiredReasonApis": [
+    "NSPrivacyAccessedAPICategoryUserDefaults",
+    "NSPrivacyAccessedAPICategoryFileTimestamp"
+  ],
+  "declaredRequiredReasonApis": [
+    "NSPrivacyAccessedAPICategoryFileTimestamp"
+  ],
+  "supportsAccountCreation": true,
+  "inAppAccountDeletion": true,
+  "deletionIsPermanent": false,
+  "thirdPartySocialLogins": ["Google", "Wallet ABC SSO"],
+  "supportsSignInWithApple": false,
+  "hasDigitalInAppPurchases": true,
+  "hasRestorePurchasesButton": false,
+  "usesStoreKitForDigitalGoods": false,
+  "usesAppTracking": true,
+  "attPurposeStringPresent": true,
+  "attPromptBeforeTracking": false,
+  "ipv6OnlyCompatible": false,
+  "containsPlaceholderText": true,
+  "demoCredentialsProvided": false,
+  "appPrivacyNutritionLabels": ["email_address", "purchase_history"],
+  "bundledSdks": [
+    {
+      "name": "Wallet ABC Pay SDK",
+      "collectedDataTypes": ["purchase_history", "device_id"]
+    },
+    {
+      "name": "MiniShop CrashReporter SDK",
+      "collectedDataTypes": ["crash_data"]
+    }
+  ]
+}

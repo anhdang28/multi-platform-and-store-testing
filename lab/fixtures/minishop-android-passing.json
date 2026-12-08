@@ -1,0 +1,36 @@
+{
+  "appName": "MiniShop Android",
+  "applicationId": "com.minishop.android.test",
+  "versionName": "3.4.0",
+  "targetSdk": 36,
+  "hasNativeLibs": true,
+  "supports16KbPageSize": true,
+  "edgeToEdgeInsetsVerified": true,
+  "supportsAccountCreation": true,
+  "inAppAccountDeletion": true,
+  "webAccountDeletionUrl": "https://minishop.test/account/delete",
+  "privacyPolicyUrl": "https://minishop.test/privacy-policy",
+  "releaseBuildDebuggable": false,
+  "artifactFormat": "aab",
+  "dataSafetyFormDeclaredTypes": [
+    "email_address",
+    "purchase_history",
+    "financial_info",
+    "device_id"
+  ],
+  "bundledSdks": [
+    {
+      "name": "Wallet ABC Pay SDK",
+      "collectedDataTypes": ["purchase_history", "financial_info"]
+    },
+    {
+      "name": "MiniShop Telemetry SDK",
+      "collectedDataTypes": ["device_id"]
+    }
+  ],
+  "userPerceivedCrashRatePct": 0.21,
+  "userPerceivedAnrRatePct": 0.09,
+  "accountType": "personal_new",
+  "closedTestTesters": 14,
+  "closedTestContinuousDays": 16
+}

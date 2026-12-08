@@ -1,0 +1,60 @@
+{
+  "screenName": "MiniShop TV Home & Flash Checkout (Broken Build)",
+  "platform": "Android TV / tvOS 10-Foot UI",
+  "overscanMarginPct": 2,
+  "initialFocusId": "nav-home",
+  "hasLoginFlow": true,
+  "supportsQrOrDeviceCodeLogin": false,
+  "nodes": [
+    {
+      "id": "nav-home",
+      "label": "Home Tab",
+      "up": null,
+      "down": "modal-flash-sale-cta",
+      "left": null,
+      "right": "card-flash-deal",
+      "backTarget": null,
+      "exitsAppWithConfirm": true
+    },
+    {
+      "id": "card-flash-deal",
+      "label": "Flash Deal Product Card",
+      "up": null,
+      "down": "btn-checkout-wallet-abc",
+      "left": "nav-home",
+      "right": "ghost-promo-banner",
+      "backTarget": "nav-home",
+      "exitsAppWithConfirm": false
+    },
+    {
+      "id": "btn-checkout-wallet-abc",
+      "label": "Pay with Wallet ABC",
+      "up": "card-flash-deal",
+      "down": null,
+      "left": "nav-home",
+      "right": null,
+      "backTarget": "nav-home",
+      "exitsAppWithConfirm": false
+    },
+    {
+      "id": "modal-flash-sale-cta",
+      "label": "Flash Sale Popup CTA (Trapped)",
+      "up": null,
+      "down": null,
+      "left": null,
+      "right": null,
+      "backTarget": null,
+      "exitsAppWithConfirm": false
+    },
+    {
+      "id": "btn-wallet-abc-settings",
+      "label": "Wallet ABC Linked Account Settings (Unreachable)",
+      "up": "nav-home",
+      "down": null,
+      "left": null,
+      "right": null,
+      "backTarget": "nav-home",
+      "exitsAppWithConfirm": false
+    }
+  ]
+}

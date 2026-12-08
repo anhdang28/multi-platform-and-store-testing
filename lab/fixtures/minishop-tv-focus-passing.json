@@ -1,0 +1,70 @@
+{
+  "screenName": "MiniShop TV Home & Flash Checkout (Release Candidate)",
+  "platform": "Android TV / tvOS 10-Foot UI",
+  "overscanMarginPct": 5,
+  "initialFocusId": "nav-home",
+  "hasLoginFlow": true,
+  "supportsQrOrDeviceCodeLogin": true,
+  "nodes": [
+    {
+      "id": "nav-home",
+      "label": "Home Tab",
+      "up": null,
+      "down": "btn-qr-login",
+      "left": null,
+      "right": "card-flash-deal",
+      "backTarget": null,
+      "exitsAppWithConfirm": true
+    },
+    {
+      "id": "card-flash-deal",
+      "label": "Flash Deal Product Card",
+      "up": null,
+      "down": "btn-checkout-wallet-abc",
+      "left": "nav-home",
+      "right": "card-daily-voucher",
+      "backTarget": "nav-home",
+      "exitsAppWithConfirm": false
+    },
+    {
+      "id": "card-daily-voucher",
+      "label": "Daily Voucher Card",
+      "up": null,
+      "down": "btn-wallet-abc-settings",
+      "left": "card-flash-deal",
+      "right": null,
+      "backTarget": "nav-home",
+      "exitsAppWithConfirm": false
+    },
+    {
+      "id": "btn-qr-login",
+      "label": "Sign In via QR / Device Code",
+      "up": "nav-home",
+      "down": null,
+      "left": null,
+      "right": "btn-checkout-wallet-abc",
+      "backTarget": "nav-home",
+      "exitsAppWithConfirm": false
+    },
+    {
+      "id": "btn-checkout-wallet-abc",
+      "label": "Pay with Wallet ABC",
+      "up": "card-flash-deal",
+      "down": null,
+      "left": "btn-qr-login",
+      "right": "btn-wallet-abc-settings",
+      "backTarget": "nav-home",
+      "exitsAppWithConfirm": false
+    },
+    {
+      "id": "btn-wallet-abc-settings",
+      "label": "Wallet ABC Linked Account Settings",
+      "up": "card-daily-voucher",
+      "down": null,
+      "left": "btn-checkout-wallet-abc",
+      "right": null,
+      "backTarget": "nav-home",
+      "exitsAppWithConfirm": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+name: Verify Repository & Cross-Platform Compliance Lab
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Repo Validator & 14 Automated Compliance Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run repository validator and compliance lab tests
+        id: run_tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm test | tee compliance-test-output.log
+
+      - name: Publish Step Summary
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          {
+            echo "## Multi-Platform & Store Compliance Gate"
+            echo ""
+            echo "| Check | Command | Outcome |"
+            echo "| :--- | :--- | :--- |"
+            echo "| Repo Validator & 14 Compliance Tests | \`npm test\` | \`${{ steps.run_tests.outcome }}\` |"
+            echo ""
+            echo "### Console Output"
+            echo '```text'
+            if [ -f compliance-test-output.log ]; then
+              cat compliance-test-output.log
+            else
+              echo "No log output captured."
+            fi
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

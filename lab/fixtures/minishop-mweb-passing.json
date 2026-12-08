@@ -1,0 +1,22 @@
+{
+  "pageName": "MiniShop Mobile Web Checkout (Wallet ABC)",
+  "url": "https://minishop.test/checkout",
+  "interactiveControls": [
+    { "id": "btn-place-order", "label": "Place Order", "widthPx": 320, "heightPx": 48 },
+    { "id": "btn-remove-voucher", "label": "Remove Voucher", "widthPx": 44, "heightPx": 44 },
+    { "id": "chk-save-wallet-abc", "label": "Remember Wallet ABC", "widthPx": 44, "heightPx": 44 }
+  ],
+  "textInputs": [
+    { "id": "input-shipping-phone", "label": "Phone Number", "fontSizePx": 16 },
+    { "id": "input-wallet-abc-pin", "label": "Wallet ABC OTP", "fontSizePx": 16 }
+  ],
+  "usesUnsafe100vh": false,
+  "viewports": [
+    { "widthPx": 320, "horizontalOverflowPx": 0 },
+    { "widthPx": 375, "horizontalOverflowPx": 0 },
+    { "widthPx": 768, "horizontalOverflowPx": 0 },
+    { "widthPx": 1024, "horizontalOverflowPx": 0 }
+  ],
+  "preservesFormStateOnRotation": true,
+  "minContrastRatio": 7.2
+}
